@@ -1,0 +1,6 @@
+## Title: Mouseover Tooltip
+## Author: WulfNet Designs
+## Notes: Anchors GameTooltip to the mouse cursor
+## Version: 1.0
+## Interface: 70300
+MouseoverTooltip.lua
